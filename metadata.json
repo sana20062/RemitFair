@@ -1,0 +1,6 @@
+{
+  "name": "RemitFair - Low-Cost Blockchain Remittance Platform",
+  "description": "Low-cost international remittance application using USDC on Polygon Amoy testnet with live USD/INR exchange rates, wallet integration, transparent fees, and interactive Web3 guide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
